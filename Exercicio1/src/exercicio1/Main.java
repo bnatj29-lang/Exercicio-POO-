@@ -21,7 +21,8 @@ public class Main {
 		// 4 - Retirar 5 unidades do estoque
 		
 		produto.diminuirEstoque(5);
-		
+		produto.aumentarEstoque(25);
+		//quantidade = 70
 		// 5 - Exibir todas as informações
 		
 		produto.calcularValorTotal();
